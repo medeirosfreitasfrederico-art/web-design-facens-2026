@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<!-- Exemplo 01 — Estrutura semântica (Aula 03)
+     Mostra o esqueleto de uma página HTML5 usando as tags semânticas
+     no lugar de <div>s genéricas. Sem CSS de propósito: o foco é a estrutura. -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplo 01 — Estrutura semântica</title>
+</head>
+<body>
+
+  <!-- Cabeçalho da página: identidade + navegação -->
+  <header>
+    <h1>Blog de Web Design</h1>
+    <nav>
+      <a href="#posts">Posts</a> |
+      <a href="#sobre">Sobre</a> |
+      <a href="#rodape">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Conteúdo principal: só um <main> por página -->
+  <main>
+    <section id="posts">
+      <h2>Últimos posts</h2>
+
+      <!-- <article>: faz sentido sozinho, mesmo fora desta página -->
+      <article>
+        <header>
+          <h3>Por que usar tags semânticas?</h3>
+          <p><small>Publicado em 10/09/2026</small></p>
+        </header>
+        <p>Tags como <strong>&lt;header&gt;</strong>, <strong>&lt;main&gt;</strong> e
+           <strong>&lt;footer&gt;</strong> dizem ao navegador, aos leitores de tela e aos
+           buscadores <em>o que</em> cada parte da página é.</p>
+      </article>
+
+      <article>
+        <header>
+          <h3>Parágrafo ou quebra de linha?</h3>
+        </header>
+        <p>O parágrafo cria um bloco separado.<br>
+           Já o &lt;br&gt; apenas pula para a linha de baixo.</p>
+        <p>Fórmula da água: H<sub>2</sub>O · Área: m<sup>2</sup></p>
+      </article>
+    </section>
+
+    <!-- <aside>: conteúdo complementar, fora do fluxo principal -->
+    <aside id="sobre">
+      <h2>Sobre</h2>
+      <p>Anotações da disciplina de Web Design — Facens 2026.</p>
+    </aside>
+  </main>
+
+  <!-- Rodapé da página -->
+  <footer id="rodape">
+    <p>&copy; 2026 · Engenharia da Computação · Facens</p>
+  </footer>
+
+</body>
+</html>

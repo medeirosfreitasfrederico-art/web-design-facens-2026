@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1">
+        <thead>
+            <!-- Cabeçalho da tabela -->    
+            <tr>
+                <th colspan="4">Aula 04 - Midias em HTML</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <!-- Imagens na tabela -->
+                <td>
+                    <h1>Imagens</h1>
+                    <img src="imagens/Shelly estelar.png" alt="Shelly estelar" width="100"><br>
+                    <img src="imagens/Colt desafiante.png"alt="Colt desafiante" width="100"><br>
+                    <img src="imagens/Ricochete calssico.png"alt="Ricochete calssico" width="100"><br>  
+                </td>
+                <!-- Vídeo na tabela -->
+                <td>
+                    <h1>Video</h1>
+                    <video src="video/videoplayback.mp4" controls width="250" height="200"></video>
+                </td>
+                <!-- Áudio na tabela -->    
+                <td>
+                    <h1>Áudio</h1>
+                    <audio src="Audio/Brawl Stars Music Video Bad Randoms - Mortis Game - Brawl Stars (youtube).mp3" alt="Seu navegador nao suporta audio"controls></audio>
+                </td>
+                <!-- Formulário na tabela -->   
+                <td>
+                    <form action="processar.php" method="post">
+                        <h1>Formulário</h1>
+                        <label for="nome">Nome:</label><br>
+                        <input type="text" name="nome" id="nome"><br><br>
+                        <label for="email">Email:</label><br>
+                        <input type="email" name="email" id="email"><br><br>
+                        <label for="mensagem">Mensagem:</label><br>
+                        <textarea id="mensagem" name="mensagem" ></textarea><br><br>
+                        <input type="submit" value="Enviar">
+                    </form>
+                </td>
+            </tr>
+            <tr>
+                <!-- Links na tabela -->
+                <td>
+                    <h1>Links</h1>  
+                    <a href="https://store.supercell.com/pt/brawlstars"><img src="imagens/El primo.png" height="100" alt="El primo"></a><br>
+                    <a href="https://pt.quizur.com/quiz/qual-brawler-eu-seria-em-brawl-stars-1m8r9"><img src="imagens/Brawl-Stars.png" height="100" alt="logo"></a><br>
+                    <a href="https://www.google.com/?hl=pt_br" target="_blank">Link para o Google</a><br>
+                </td>
+                <!-- Lista ordenada e desordenada na tabela -->
+                <td>
+                    <h1>Listas</h1>
+                    <ol>
+                        <li>Lista ordenada 1</li>
+                        <li>Lista ordenada 2</li>
+                        <li>Lista ordenada 3</li>
+                    </ol>
+                    <ul>
+                        <li>Lista não ordenada 1</li>
+                        <li>Lista não ordenada 2</li>
+                        <li>Lista não ordenada 3</li>
+                    </ul>
+                </td>
+                <!-- Tabela dentro da tabela -->
+                <td>
+                    <h1>Tabela</h1>
+                    <table border="1">
+                        <thead>
+                            <tr>
+                                <th>Coluna 1</th>
+                                <th>Coluna 2</th>
+                                <th>Coluna 3</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Linha 1</td>
+                                <td>Dado 1</td>
+                                <td>Dado 2</td>
+                            </tr>
+                            <tr>
+                                <td>Linha 2</td>
+                                <td>Dado 3</td>
+                                <td>Dado 4</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+                <!-- Identificadores de classes e contêineres na tabela -->
+                <td>
+                    <h1>Identificadores e classes</h1>
+                    <p id="introdução">
+                        Paragrafo com id.
+                    </p>
+                    <p class="destaque">
+                        Paragrafo com classes "destaque".
+                    </p>
+                    <div class="explicacao">
+                        <h3>Div contêiner</h3>
+                        <p>
+                            Paragrafo dentro do contêiner.
+                        </p>
+                    </div>
+                </td>
+            </tr>
+            <!-- Rodapé da tabela -->
+            <tr>
+                <th colspan="4">Exemplo didático de HTML</th>
+            </tr>   
+        </tbody>
+    </table>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<!-- Exemplo 03 — SEO no HTML (Aula 05)
+     Página curta, mas com o <head> e a estrutura seguindo o checklist de SEO. -->
+<html lang="pt-BR"> <!-- idioma: ajuda buscadores e leitores de tela -->
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport: adaptação ao celular -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- título único, até ~60 caracteres -->
+  <title>Resumo de SEO em HTML | Web Design Facens</title>
+
+  <!-- descrição para o resultado da busca, até ~155 caracteres -->
+  <meta name="description" content="Checklist prático de SEO em HTML: title, meta description, headings, alt de imagens e dados estruturados.">
+
+  <!-- endereço "oficial" da página, evita conteúdo duplicado -->
+  <link rel="canonical" href="https://exemplo.com/seo-em-html">
+
+  <!-- favicon (aqui um emoji em SVG, para não precisar de arquivo) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔎</text></svg>">
+
+  <!-- dados estruturados (JSON-LD) para resultados enriquecidos -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{
+      "@type": "Question",
+      "name": "Quantos h1 uma página deve ter?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Apenas um, descrevendo o assunto principal." }
+    }]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <!-- breadcrumb em lista ordenada -->
+    <nav aria-label="Você está aqui">
+      <ol>
+        <li><a href="/">Início</a></li>
+        <li><a href="/aulas">Aulas</a></li>
+        <li>SEO em HTML</li>
+      </ol>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <!-- um único h1 -->
+      <h1>SEO em HTML: o essencial</h1>
+
+      <section>
+        <h2>Headings em ordem</h2>
+        <p>Use h2 para seções e h3 para subseções, sem pular níveis por estética.</p>
+        <h3>E a aparência?</h3>
+        <p>Tamanho e cor de títulos se ajustam no CSS.</p>
+      </section>
+
+      <section>
+        <h2>Imagens</h2>
+        <!-- alt descritivo + width/height para não "pular" o layout -->
+        <img src="https://interactive-examples.mdn.mozilla.net/media/cc0-images/grapefruit-slice-332-332.jpg"
+             alt="Fatia de toranja sobre fundo claro" width="200" height="200">
+      </section>
+
+      <section>
+        <h2>Links descritivos</h2>
+        <!-- evite "clique aqui" -->
+        <p>Leia o <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=pt-br">guia de SEO para iniciantes do Google</a>.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <p>Exemplo da disciplina de Web Design — Facens 2026</p>
+  </footer>
+</body>
+</html>

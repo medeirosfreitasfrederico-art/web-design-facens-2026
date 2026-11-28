@@ -1,0 +1,96 @@
+/* Exemplo 05 — style.css */
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+  color: #1f2933;
+}
+
+section { margin-bottom: 40px; }
+
+/* ---------- Box Model ---------- */
+.tag { padding: 2px 8px; border-radius: 4px; font-size: 0.85rem; }
+.margem        { background: #fde2c4; }
+.borda         { background: #333; color: #fff; }
+.preenchimento { background: #c9f0c6; }
+.conteudo      { background: #c7dcff; }
+
+/* o fundo laranja deixa a margem visível */
+.mostra-margem {
+  display: inline-block;
+  background: #fde2c4;
+}
+
+.caixa {
+  width: 220px;            /* content + padding + border (por causa do border-box) */
+  margin: 24px;            /* espaço externo */
+  border: 6px solid #333;  /* borda */
+  padding: 24px;           /* espaço interno */
+  background: #c9f0c6;     /* o padding mostra a cor de fundo */
+  text-align: center;
+}
+
+.miolo {
+  background: #c7dcff;     /* área do conteúdo */
+  padding: 12px 0;
+}
+
+/* ---------- Flexbox ---------- */
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+fieldset { border: 1px solid #ccc; border-radius: 6px; }
+fieldset button { margin: 2px; cursor: pointer; }
+
+.flex-container {
+  display: flex;                 /* liga o Flexbox no PAI */
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 260px;
+  padding: 12px;
+  border: 2px dashed #888;
+  background: #f5f7fb;
+}
+
+.item {
+  width: 70px;
+  height: 70px;
+  display: flex;                 /* flex dentro do item, só para centralizar o número */
+  justify-content: center;
+  align-items: center;
+  background: #1e5bd8;
+  color: #fff;
+  font-size: 1.4rem;
+  border-radius: 8px;
+}
+.item.alto { height: 120px; }
+
+/* ---------- Responsivo ---------- */
+.cards {
+  display: flex;
+  flex-wrap: wrap;               /* deixa quebrar de linha */
+  gap: 16px;
+}
+
+.card {
+  flex: 1 1 180px;               /* cresce, encolhe, base de 180px */
+  padding: 32px 16px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 600px) {
+  .cards { flex-direction: column; }
+}

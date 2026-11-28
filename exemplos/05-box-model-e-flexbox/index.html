@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<!-- Exemplo 05 — Box Model e Flexbox (Aula 07)
+     Os botões trocam os valores de justify-content, align-items e flex-direction
+     do contêiner para ver o efeito de cada propriedade na hora. -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplo 05 — Box Model e Flexbox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Box Model e Flexbox</h1>
+
+  <!-- BOX MODEL -->
+  <section>
+    <h2>Box Model</h2>
+    <p>Cada camada tem uma cor: <span class="tag margem">margin</span>
+       <span class="tag borda">border</span> <span class="tag preenchimento">padding</span>
+       <span class="tag conteudo">content</span></p>
+    <div class="mostra-margem">
+      <div class="caixa"><div class="miolo">content</div></div>
+    </div>
+  </section>
+
+  <!-- FLEXBOX -->
+  <section>
+    <h2>Flexbox</h2>
+
+    <div class="controles">
+      <fieldset>
+        <legend>flex-direction</legend>
+        <button data-prop="flexDirection" data-valor="row">row</button>
+        <button data-prop="flexDirection" data-valor="column">column</button>
+      </fieldset>
+      <fieldset>
+        <legend>justify-content</legend>
+        <button data-prop="justifyContent" data-valor="flex-start">flex-start</button>
+        <button data-prop="justifyContent" data-valor="center">center</button>
+        <button data-prop="justifyContent" data-valor="space-between">space-between</button>
+        <button data-prop="justifyContent" data-valor="space-around">space-around</button>
+      </fieldset>
+      <fieldset>
+        <legend>align-items</legend>
+        <button data-prop="alignItems" data-valor="flex-start">flex-start</button>
+        <button data-prop="alignItems" data-valor="center">center</button>
+        <button data-prop="alignItems" data-valor="flex-end">flex-end</button>
+      </fieldset>
+    </div>
+
+    <p>CSS atual do contêiner: <code id="css-atual"></code></p>
+
+    <div class="flex-container" id="flex">
+      <div class="item">1</div>
+      <div class="item alto">2</div>
+      <div class="item">3</div>
+    </div>
+  </section>
+
+  <!-- RESPONSIVO -->
+  <section>
+    <h2>Cards responsivos (flex-wrap + media query)</h2>
+    <p>Diminua a largura da janela: os cards quebram de linha e, no celular, viram coluna.</p>
+    <div class="cards">
+      <article class="card">HTML</article>
+      <article class="card">CSS</article>
+      <article class="card">JavaScript</article>
+      <article class="card">Git</article>
+    </div>
+  </section>
+
+  <script>
+    // Guarda os valores atuais e aplica no style do contêiner a cada clique
+    const flex = document.querySelector("#flex");
+    const saida = document.querySelector("#css-atual");
+    const atual = { flexDirection: "row", justifyContent: "flex-start", alignItems: "flex-start" };
+
+    // converte "justifyContent" em "justify-content" para exibir
+    const paraCss = nome => nome.replace(/[A-Z]/g, letra => "-" + letra.toLowerCase());
+
+    function mostrarCss() {
+      saida.textContent = Object.entries(atual)
+        .map(([prop, valor]) => `${paraCss(prop)}: ${valor};`)
+        .join(" ");
+    }
+
+    document.querySelectorAll("[data-prop]").forEach(botao => {
+      botao.addEventListener("click", () => {
+        atual[botao.dataset.prop] = botao.dataset.valor;
+        flex.style[botao.dataset.prop] = botao.dataset.valor;
+        mostrarCss();
+      });
+    });
+
+    mostrarCss();
+  </script>
+</body>
+</html>

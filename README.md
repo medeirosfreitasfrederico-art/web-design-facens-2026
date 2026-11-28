@@ -2,7 +2,7 @@
 
 # 🌐 Web Design — Facens 2026
 
-**Portfólio da disciplina de Web Design (CP100) · Engenharia da Computação**
+**Portfólio da disciplina de Web Design (CP100) · Engenharia da Computação** 
 
 Prof. Me. Deivison S. Takatu · Aluno: Frederico de Medeiros Freitas
 

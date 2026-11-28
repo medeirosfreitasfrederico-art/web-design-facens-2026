@@ -26,7 +26,7 @@ Este repositório reúne **tudo o que foi trabalhado no semestre**: slides das a
 | Ver o que o grupo entregou | [🛠️ Atividades](atividades/README.md) |
 | Testar um conceito isolado | [💡 Exemplos](exemplos/README.md) |
 | Consultar uma tag, propriedade ou comando | [🧭 Guias](guias/README.md) |
-| Ver o projeto final | [💧 HydroCasa](projeto-final/README.md) |
+| Ver o projeto final | [💧 HydroCasa](projeto-final/README.md) · [site publicado](https://hydrocasa.vercel.app/) |
 | Saber como a disciplina é avaliada | [🎓 Disciplina](disciplina/README.md) |
 
 ## 📂 Estrutura

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- Exemplo 04 — CSS: seletores, cores e tipografia (Aula 06)
+     Mostra as três formas de aplicar CSS. O estilo principal está no arquivo externo style.css. -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplo 04 — CSS básico</title>
+
+  <!-- 1) CSS EXTERNO (forma recomendada) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- 2) CSS INTERNO: vale só para esta página -->
+  <style>
+    .interno { border-left: 4px solid var(--destaque); padding-left: 12px; }
+  </style>
+</head>
+<body>
+  <header id="cabecalho-principal">
+    <h1>CSS na prática</h1>
+    <nav>
+      <a href="#seletores">Seletores</a>
+      <a href="#texto">Texto</a>
+      <a href="#posicao">Posição</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="seletores">
+      <h2>Seletores</h2>
+      <p>Este parágrafo usa o seletor de <strong>tag</strong> (<code>p</code>).</p>
+      <p class="destaque">Este usa a <strong>classe</strong> <code>.destaque</code>.</p>
+      <p class="destaque">A mesma classe pode ser usada em vários elementos.</p>
+      <p class="interno">Este vem do CSS <strong>interno</strong> (tag &lt;style&gt;).</p>
+      <!-- 3) CSS IN-LINE: só para testes rápidos -->
+      <p style="color: crimson;">Este vem do CSS <strong>in-line</strong> (atributo style).</p>
+      <p><a href="#">Passe o mouse neste link</a> para ver a pseudo-classe <code>:hover</code>.</p>
+    </section>
+
+    <section id="texto">
+      <h2>Cores e tipografia</h2>
+      <p class="fonte-serifada">font-family com fonte serifada.</p>
+      <p class="tamanho-rem">font-size em rem (relativo à raiz).</p>
+      <p class="centro">text-align: center</p>
+      <button class="botao-primario">Botão com classe</button>
+    </section>
+
+    <section id="posicao">
+      <h2>Position</h2>
+      <div class="caixa-relativa">
+        position: relative
+        <span class="selo">absolute</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>O cabeçalho usa <code>position: sticky</code> e fica preso no topo ao rolar.</p>
+  </footer>
+</body>
+</html>

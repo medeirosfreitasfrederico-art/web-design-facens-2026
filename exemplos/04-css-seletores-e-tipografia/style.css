@@ -1,0 +1,97 @@
+/* Exemplo 04 — style.css
+   Estrutura de toda regra:  seletor { propriedade: valor; } */
+
+/* Variáveis CSS: valores reaproveitados em todo o arquivo */
+:root {
+  --fundo: #f5f7fb;
+  --texto: #1f2933;
+  --primaria: #1e5bd8;
+  --destaque: #f4b400;
+}
+
+/* Seletor universal: zera margens padrão do navegador */
+* { box-sizing: border-box; }
+
+/* Seletor de tag */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: var(--texto);
+  background-color: var(--fundo);
+  line-height: 1.6;
+}
+
+/* Seletor de id (elemento único) */
+#cabecalho-principal {
+  position: sticky;   /* gruda no topo ao rolar */
+  top: 0;
+  padding: 16px 24px;
+  background: #333;
+  color: #fff;
+}
+
+#cabecalho-principal h1 { margin: 0 0 8px; }
+
+/* Seletor descendente: links dentro do nav */
+nav a {
+  color: #fff;
+  margin-right: 16px;
+  text-decoration: none;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Seletor de classe (vários elementos) */
+.destaque {
+  background-color: #fff7c2;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+/* Pseudo-classe: estado do elemento */
+a:hover { color: var(--primaria); text-decoration: underline; }
+nav a:hover { color: var(--destaque); }
+
+.fonte-serifada { font-family: Georgia, "Times New Roman", serif; }
+.tamanho-rem    { font-size: 1.4rem; }
+.centro         { text-align: center; }
+
+.botao-primario {
+  background: var(--primaria);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;          /* vertical | horizontal */
+  border-radius: 6px;
+  cursor: pointer;
+}
+.botao-primario:hover { opacity: 0.85; }
+
+/* position: relative cria a referência para o filho absolute */
+.caixa-relativa {
+  position: relative;
+  width: 260px;
+  height: 120px;
+  padding: 12px;
+  border: 2px dashed #888;
+}
+
+.selo {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  background: var(--destaque);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+footer {
+  text-align: center;
+  padding: 24px;
+  color: #666;
+}
